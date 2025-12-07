@@ -1,0 +1,205 @@
+.training-item {
+    transition: all 0.3s ease;
+    border-bottom: 1px solid #eaeaea;
+  }
+  
+  .training-item:hover {
+    background-color: #f8fafc;
+    transform: translateX(4px);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  }
+  
+  .training-item:last-child {
+    border-bottom: none;
+  }
+  
+  .training-date {
+    padding: 16px 20px;
+    font-size: 1.1rem;
+    color: #2c3e50;
+    font-weight: 500;
+  }
+  
+  .training-date .date-display {
+    background-color: #f1f8ff;
+    padding: 6px 12px;
+    border-radius: 6px;
+    border-left: 4px solid #4a90e2;
+    display: inline-block;
+    min-width: 110px;
+    text-align: center;
+  }
+  
+  .training-distance {
+    padding: 16px 20px;
+    font-size: 1.1rem;
+    color: #2c3e50;
+  }
+  
+  .training-distance .distance-value {
+    font-weight: 600;
+    color: #1a1a1a;
+    font-size: 1.2rem;
+  }
+  
+  .training-distance .distance-unit {
+    color: #6c757d;
+    font-size: 0.9rem;
+    margin-left: 4px;
+  }
+  
+  .training-actions {
+    padding: 16px 20px;
+  }
+  
+  .actions-container {
+    display: flex;
+    gap: 12px;
+    justify-content: flex-start;
+    align-items: center;
+  }
+  
+  .action-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    width: 44px;
+    height: 44px;
+  }
+  
+  .action-btn .icon {
+    font-size: 1.3rem;
+    transition: transform 0.2s ease;
+  }
+  
+  .action-btn:hover .icon {
+    transform: scale(1.1);
+  }
+  
+  .action-btn .tooltip {
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #333;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    margin-bottom: 8px;
+    pointer-events: none;
+    z-index: 100;
+  }
+  
+  .action-btn .tooltip::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    border-width: 4px;
+    border-style: solid;
+    border-color: #333 transparent transparent transparent;
+  }
+  
+  .action-btn:hover .tooltip {
+    opacity: 1;
+    visibility: visible;
+  }
+  
+  .edit-btn {
+    color: #4a90e2;
+    background-color: rgba(74, 144, 226, 0.1);
+    border: 2px solid rgba(74, 144, 226, 0.2);
+  }
+  
+  .edit-btn:hover {
+    background-color: rgba(74, 144, 226, 0.2);
+    border-color: rgba(74, 144, 226, 0.4);
+    box-shadow: 0 4px 12px rgba(74, 144, 226, 0.15);
+  }
+  
+  .delete-btn {
+    color: #e74c3c;
+    background-color: rgba(231, 76, 60, 0.1);
+    border: 2px solid rgba(231, 76, 60, 0.2);
+  }
+  
+  .delete-btn:hover {
+    background-color: rgba(231, 76, 60, 0.2);
+    border-color: rgba(231, 76, 60, 0.4);
+    box-shadow: 0 4px 12px rgba(231, 76, 60, 0.15);
+  }
+  
+  @media (max-width: 768px) {
+    .training-item {
+      display: flex;
+      flex-direction: column;
+      padding: 16px;
+      border-bottom: 2px solid #eaeaea;
+      margin-bottom: 12px;
+      border-radius: 8px;
+      background-color: white;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    }
+  
+    .training-date,
+    .training-distance,
+    .training-actions {
+      padding: 8px 0;
+      width: 100%;
+    }
+  
+    .training-date .date-display {
+      display: block;
+      text-align: left;
+      min-width: auto;
+      padding: 8px 12px;
+    }
+  
+    .actions-container {
+      justify-content: center;
+      padding-top: 12px;
+      border-top: 1px solid #eee;
+    }
+  
+    .action-btn {
+      width: 50px;
+      height: 50px;
+    }
+  
+    .action-btn .icon {
+      font-size: 1.4rem;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .training-item {
+      padding: 12px;
+      margin-bottom: 10px;
+    }
+  
+    .training-date .date-display {
+      font-size: 1rem;
+    }
+  
+    .training-distance .distance-value {
+      font-size: 1.1rem;
+    }
+  
+    .action-btn {
+      width: 46px;
+      height: 46px;
+    }
+  }
